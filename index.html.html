@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emergency Plumber in Lincoln | 24/7 Plumbing Service</title>
+  <meta name="description" content="Need an emergency plumber in Lincoln, NE? Call (402) 885-4857 now for immediate help — available 24/7. Fast response, licensed local plumbers." />
+  <meta name="keywords" content="emergency plumber Lincoln NE, 24/7 plumber Lincoln Nebraska, drain cleaning, leak repair, water heater repair, pipe repair" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:       #0B1C3A;
+      --navy-mid:   #122751;
+      --blue:       #1A56CC;
+      --blue-light: #3B82F6;
+      --sky:        #DBEAFE;
+      --gold:       #C9973A;
+      --gold-light: #F5DFA5;
+      --white:      #FFFFFF;
+      --off-white:  #F7F9FC;
+      --smoke:      #EEF2F8;
+      --text:       #1A2332;
+      --muted:      #5A6A82;
+      --border:     #D4DCEB;
+      --green:      #16A34A;
+      --radius-sm:  4px;
+      --radius:     8px;
+      --radius-lg:  14px;
+      --shadow-sm:  0 1px 4px rgba(11,28,58,.08);
+      --shadow-md:  0 4px 20px rgba(11,28,58,.12);
+      --shadow-lg:  0 12px 48px rgba(11,28,58,.18);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ─── HEADER ─── */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 200;
+      background: var(--navy);
+      border-bottom: 1px solid rgba(255,255,255,.07);
+      padding: 0 clamp(16px, 5vw, 60px);
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 2px 20px rgba(0,0,0,.3);
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      flex-shrink: 0;
+      min-width: 0;
+    }
+
+    .logo-shield { width: 36px; height: 36px; flex-shrink: 0; }
+
+    .logo-name {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: clamp(12px, 2.8vw, 17px);
+      color: var(--white);
+      line-height: 1.2;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .logo-name span {
+      display: block;
+      font-size: 0.7em;
+      font-weight: 400;
+      color: var(--gold-light);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .header-phone-wrap {
+      display: none;
+      flex-direction: column;
+      align-items: flex-end;
+      line-height: 1.2;
+    }
+
+    @media (min-width: 500px) { .header-phone-wrap { display: flex; } }
+
+    .header-phone-label {
+      font-size: 10px;
+      font-weight: 500;
+      color: var(--gold-light);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .header-phone-num {
+      font-size: clamp(14px, 2.8vw, 18px);
+      font-weight: 700;
+      color: var(--white);
+      text-decoration: none;
+      letter-spacing: 0.02em;
+      transition: color .2s;
+    }
+
+    .header-phone-num:hover { color: var(--gold-light); }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--gold);
+      color: var(--navy);
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: clamp(12px, 2.8vw, 15px);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 11px 18px;
+      border-radius: var(--radius-sm);
+      white-space: nowrap;
+      border: none;
+      cursor: pointer;
+      transition: background .2s, transform .12s, box-shadow .2s;
+      box-shadow: 0 2px 12px rgba(201,151,58,.35);
+    }
+
+    .btn-primary:hover { background: #b8872f; box-shadow: 0 4px 18px rgba(201,151,58,.5); }
+    .btn-primary:active { transform: scale(0.97); }
+
+    /* ─── HERO ─── */
+    .hero {
+      background: var(--navy);
+      position: relative;
+      overflow: hidden;
+      padding: clamp(48px, 10vw, 108px) clamp(20px, 5vw, 60px) clamp(56px, 12vw, 118px);
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(ellipse 80% 60% at 70% 50%, rgba(26,86,204,.25) 0%, transparent 70%),
+        radial-gradient(ellipse 50% 80% at 90% 80%, rgba(26,86,204,.12) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      top: 0; bottom: 0;
+      right: clamp(80px, 22vw, 340px);
+      width: 1px;
+      background: linear-gradient(to bottom, transparent, rgba(201,151,58,.25) 30%, rgba(201,151,58,.25) 70%, transparent);
+      display: none;
+    }
+
+    @media (min-width: 900px) { .hero::after { display: block; } }
+
+    .hero-inner { position: relative; z-index: 1; max-width: 680px; }
+
+    /* Live status badge */
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid rgba(201,151,58,.4);
+      background: rgba(201,151,58,.08);
+      color: var(--gold-light);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 22px;
+    }
+
+    .pulse-dot {
+      width: 7px; height: 7px;
+      background: #4ADE80;
+      border-radius: 50%;
+      animation: pulse-anim 2s ease-in-out infinite;
+      flex-shrink: 0;
+    }
+
+    @keyframes pulse-anim {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: .45; transform: scale(1.5); }
+    }
+
+    .hero h1 {
+      font-family: 'DM Serif Display', serif;
+      font-weight: 400;
+      font-size: clamp(36px, 7.5vw, 72px);
+      line-height: 1.08;
+      color: var(--white);
+      margin-bottom: 18px;
+      letter-spacing: -0.01em;
+    }
+
+    .hero h1 em { font-style: italic; color: var(--gold-light); }
+
+    /* Updated subheadline — direct, action-oriented */
+    .hero-sub {
+      font-size: clamp(17px, 2.8vw, 20px);
+      color: rgba(255,255,255,.82);
+      max-width: 500px;
+      margin-bottom: 10px;
+      font-weight: 400;
+      line-height: 1.55;
+    }
+
+    /* New trust line below subheadline */
+    .hero-trust-line {
+      font-size: 14px;
+      color: rgba(255,255,255,.5);
+      margin-bottom: 30px;
+      font-weight: 400;
+    }
+
+    .hero-trust-line strong { color: rgba(255,255,255,.75); font-weight: 500; }
+
+    /* Hesitation-removal line */
+    .hero-no-obligation {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 13.5px;
+      color: rgba(255,255,255,.55);
+      margin-bottom: 28px;
+      font-style: italic;
+    }
+
+    .hero-no-obligation::before {
+      content: '🔒';
+      font-style: normal;
+      font-size: 12px;
+    }
+
+    /* CTA button + phone */
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .btn-hero {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--gold);
+      color: var(--navy);
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: clamp(16px, 3.5vw, 20px);
+      letter-spacing: 0.02em;
+      text-decoration: none;
+      padding: 18px 36px;
+      border-radius: var(--radius-sm);
+      box-shadow: 0 6px 30px rgba(201,151,58,.45);
+      transition: background .2s, transform .15s, box-shadow .2s;
+      white-space: nowrap;
+    }
+
+    .btn-hero:hover {
+      background: #b8872f;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 40px rgba(201,151,58,.6);
+    }
+
+    .btn-hero:active { transform: scale(0.97); }
+
+    @media (max-width: 480px) {
+      .btn-hero {
+        width: 100%;
+        justify-content: center;
+        padding: 20px 24px;
+        font-size: 18px;
+      }
+      .hero-cta-row { flex-direction: column; align-items: flex-start; }
+    }
+
+    .hero-phone-alt { color: rgba(255,255,255,.5); font-size: 14px; }
+
+    .hero-phone-alt a {
+      color: var(--white);
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 17px;
+      transition: color .2s;
+    }
+
+    .hero-phone-alt a:hover { color: var(--gold-light); }
+
+    /* Benefit micro-copy below CTA */
+    .hero-microcopy {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 20px;
+      margin-bottom: 36px;
+    }
+
+    .hero-microcopy span {
+      font-size: 13px;
+      color: rgba(255,255,255,.6);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .hero-microcopy span::before {
+      content: '✔';
+      color: #4ADE80;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    /* Social proof / activity ticker */
+    .hero-activity {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: var(--radius);
+      padding: 10px 16px;
+      margin-bottom: 36px;
+    }
+
+    .activity-icon {
+      width: 28px; height: 28px;
+      background: rgba(74,222,128,.15);
+      border: 1px solid rgba(74,222,128,.3);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      flex-shrink: 0;
+    }
+
+    .activity-text {
+      font-size: 13px;
+      color: rgba(255,255,255,.65);
+      line-height: 1.35;
+    }
+
+    .activity-text strong { color: rgba(255,255,255,.9); font-weight: 600; }
+
+    /* Bottom trust bar */
+    .hero-trust {
+      display: flex;
+      flex-wrap: wrap;
+      border-top: 1px solid rgba(255,255,255,.1);
+      padding-top: 26px;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding-right: 24px;
+      margin-right: 24px;
+      border-right: 1px solid rgba(255,255,255,.1);
+      margin-bottom: 10px;
+    }
+
+    .trust-item:last-child { border-right: none; }
+
+    .trust-icon {
+      width: 30px; height: 30px;
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      flex-shrink: 0;
+    }
+
+    .trust-text { font-size: 13px; font-weight: 500; color: rgba(255,255,255,.6); line-height: 1.3; }
+    .trust-text strong { display: block; color: var(--white); font-weight: 600; font-size: 13px; }
+
+    /* ─── SECTION EYEBROW ─── */
+    .section-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .eyebrow-line {
+      display: inline-block;
+      width: 32px; height: 2px;
+      background: var(--gold);
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+
+    .eyebrow-text {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--blue);
+    }
+
+    .section-title {
+      font-family: 'DM Serif Display', serif;
+      font-weight: 400;
+      font-size: clamp(26px, 5vw, 44px);
+      line-height: 1.1;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+
+    /* ─── SERVICES ─── */
+    .services {
+      background: var(--off-white);
+      padding: clamp(56px, 10vw, 100px) clamp(20px, 5vw, 60px);
+    }
+
+    .services-header { max-width: 520px; margin-bottom: 48px; }
+
+    /* Mid-page CTA strip */
+    .services-cta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      background: var(--navy);
+      border-radius: var(--radius-lg);
+      padding: 22px 28px;
+      margin-bottom: 40px;
+    }
+
+    .strip-text {
+      font-size: clamp(15px, 2.5vw, 17px);
+      color: rgba(255,255,255,.85);
+      font-weight: 400;
+    }
+
+    .strip-text strong { color: var(--white); font-weight: 700; }
+
+    .strip-right {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .strip-phone {
+      font-size: clamp(16px, 3vw, 20px);
+      font-weight: 700;
+      color: var(--gold-light);
+      text-decoration: none;
+      letter-spacing: 0.02em;
+      transition: color .2s;
+    }
+
+    .strip-phone:hover { color: var(--white); }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 16px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px 20px;
+      transition: border-color .25s, box-shadow .25s, transform .25s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--blue), var(--blue-light));
+      opacity: 0;
+      transition: opacity .25s;
+    }
+
+    .service-card:hover { border-color: transparent; box-shadow: 0 8px 32px rgba(26,86,204,.13); transform: translateY(-4px); }
+    .service-card:hover::before { opacity: 1; }
+
+    .service-icon-wrap {
+      width: 46px; height: 46px;
+      background: var(--sky);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 21px;
+      margin-bottom: 12px;
+      transition: background .25s;
+    }
+
+    .service-card:hover .service-icon-wrap { background: var(--blue); }
+
+    .service-card h3 { font-weight: 600; font-size: 15px; color: var(--text); line-height: 1.3; }
+    .service-card p { font-size: 13px; color: var(--muted); margin-top: 4px; line-height: 1.55; }
+
+    /* ─── WHY US ─── */
+    .why {
+      background: var(--white);
+      padding: clamp(56px, 10vw, 100px) clamp(20px, 5vw, 60px);
+    }
+
+    .why-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(28px, 6vw, 72px);
+      align-items: start;
+      margin-top: 44px;
+    }
+
+    @media (max-width: 720px) { .why-layout { grid-template-columns: 1fr; } }
+
+    .why-list { display: flex; flex-direction: column; gap: 18px; }
+
+    .why-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding: 20px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      transition: border-color .25s, box-shadow .25s;
+    }
+
+    .why-item:hover { border-color: var(--blue); box-shadow: var(--shadow-md); }
+
+    .why-num {
+      width: 38px; height: 38px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: var(--gold-light);
+      font-family: 'DM Serif Display', serif;
+      font-size: 17px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .why-item h3 { font-weight: 600; font-size: 15px; color: var(--text); margin-bottom: 3px; }
+    .why-item p { font-size: 13.5px; color: var(--muted); line-height: 1.6; }
+
+    /* Sticky CTA panel */
+    .why-panel {
+      background: var(--navy);
+      border-radius: var(--radius-lg);
+      padding: clamp(28px, 4vw, 44px);
+      position: sticky;
+      top: 88px;
+    }
+
+    .why-panel-eyebrow {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 12px;
+    }
+
+    .why-panel h3 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(22px, 3.5vw, 32px);
+      color: var(--white);
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+
+    .why-panel p { font-size: 14px; color: rgba(255,255,255,.6); margin-bottom: 22px; line-height: 1.65; }
+
+    .why-panel-phone {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+      padding: 15px;
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: var(--radius);
+      text-decoration: none;
+      transition: background .2s;
+    }
+
+    .why-panel-phone:hover { background: rgba(255,255,255,.12); }
+
+    .phone-icon-circle {
+      width: 38px; height: 38px;
+      background: var(--gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .why-panel-phone-num { font-size: clamp(17px, 2.8vw, 21px); font-weight: 700; color: var(--white); letter-spacing: 0.02em; }
+    .why-panel-phone-sub { font-size: 11px; color: rgba(255,255,255,.5); margin-top: 1px; }
+
+    /* ─── FINAL CTA ─── */
+    .final-cta {
+      background: linear-gradient(135deg, var(--navy-mid) 0%, #0a1628 100%);
+      padding: clamp(60px, 11vw, 112px) clamp(20px, 5vw, 60px);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .final-cta::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 60% 70% at 50% 50%, rgba(26,86,204,.18) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .final-cta-inner { position: relative; z-index: 1; max-width: 600px; margin: 0 auto; }
+
+    .final-cta h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(32px, 6vw, 58px);
+      font-weight: 400;
+      color: var(--white);
+      line-height: 1.1;
+      margin-bottom: 12px;
+    }
+
+    .final-cta p {
+      color: rgba(255,255,255,.6);
+      font-size: clamp(15px, 2.5vw, 17px);
+      margin-bottom: 28px;
+      font-weight: 300;
+    }
+
+    .final-phone {
+      display: inline-block;
+      font-size: clamp(28px, 6vw, 50px);
+      font-weight: 700;
+      color: var(--gold-light);
+      text-decoration: none;
+      letter-spacing: 0.02em;
+      margin-bottom: 24px;
+      transition: color .2s;
+      line-height: 1;
+    }
+
+    .final-phone:hover { color: var(--white); }
+
+    .btn-hero-lg {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--gold);
+      color: var(--navy);
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: clamp(17px, 3.5vw, 22px);
+      letter-spacing: 0.03em;
+      text-decoration: none;
+      padding: 20px 48px;
+      border-radius: var(--radius-sm);
+      box-shadow: 0 8px 36px rgba(201,151,58,.45);
+      transition: background .2s, transform .15s, box-shadow .2s;
+    }
+
+    .btn-hero-lg:hover { background: #b8872f; transform: translateY(-2px); box-shadow: 0 12px 44px rgba(201,151,58,.6); }
+
+    .final-cta-microcopy {
+      margin-top: 16px;
+      font-size: 13px;
+      color: rgba(255,255,255,.4);
+    }
+
+    /* ─── CONTACT ─── */
+    .contact {
+      background: var(--smoke);
+      padding: clamp(56px, 10vw, 96px) clamp(20px, 5vw, 60px);
+    }
+
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(32px, 6vw, 72px);
+      align-items: start;
+      margin-top: 44px;
+    }
+
+    @media (max-width: 720px) { .contact-layout { grid-template-columns: 1fr; } }
+
+    .contact-info h3 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(20px, 3.5vw, 30px);
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+
+    .contact-info p { font-size: 15px; color: var(--muted); margin-bottom: 24px; line-height: 1.7; }
+
+    .contact-phone-block {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: var(--navy);
+      border-radius: var(--radius-lg);
+      padding: 18px 22px;
+      text-decoration: none;
+      transition: opacity .2s;
+      margin-bottom: 14px;
+    }
+
+    .contact-phone-block:hover { opacity: .9; }
+
+    .cp-icon {
+      width: 42px; height: 42px;
+      background: var(--gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .cp-text-label { font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,.5); }
+    .cp-text-num { font-size: clamp(17px, 3vw, 22px); font-weight: 700; color: var(--white); letter-spacing: 0.02em; }
+
+    .contact-hours {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--muted);
+      padding: 13px 16px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .contact-form-wrap {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: clamp(24px, 4vw, 38px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .form-title { font-family: 'DM Serif Display', serif; font-size: 21px; color: var(--text); margin-bottom: 5px; }
+    .form-sub { font-size: 13.5px; color: var(--muted); margin-bottom: 22px; }
+    .form-group { margin-bottom: 13px; }
+
+    .form-group label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 5px;
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 13px 15px;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      font-family: 'Outfit', sans-serif;
+      font-size: 15px;
+      color: var(--text);
+      background: var(--white);
+      transition: border-color .2s, box-shadow .2s;
+      -webkit-appearance: none;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus {
+      outline: none;
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(26,86,204,.1);
+    }
+
+    .form-group input::placeholder { color: #A0ABBE; }
+
+    .btn-submit {
+      width: 100%;
+      background: var(--navy);
+      color: var(--white);
+      font-family: 'Outfit', sans-serif;
+      font-weight: 600;
+      font-size: 16px;
+      letter-spacing: 0.04em;
+      border: none;
+      padding: 15px;
+      border-radius: var(--radius);
+      cursor: pointer;
+      transition: background .2s, transform .1s;
+      margin-top: 5px;
+    }
+
+    .btn-submit:hover { background: #0e2445; }
+    .btn-submit:active { transform: scale(0.98); }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: var(--navy);
+      border-top: 1px solid rgba(255,255,255,.06);
+      padding: 24px clamp(20px, 5vw, 60px);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .footer-copy { font-size: 13px; color: rgba(255,255,255,.35); }
+
+    .footer-phone a {
+      font-size: 15px;
+      font-weight: 600;
+      color: rgba(255,255,255,.55);
+      text-decoration: none;
+      transition: color .2s;
+    }
+
+    .footer-phone a:hover { color: var(--white); }
+
+    .footer-disclaimer {
+      background: #060f1e;
+      padding: 14px clamp(20px, 5vw, 60px);
+      font-size: 11px;
+      color: rgba(255,255,255,.22);
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    /* ─── FLOATING CALL BAR (mobile) ─── */
+    .floating-bar {
+      display: none;
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      z-index: 300;
+      background: var(--navy);
+      border-top: 2px solid var(--gold);
+      padding: 11px 18px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      box-shadow: 0 -4px 24px rgba(0,0,0,.3);
+      transition: transform .3s ease;
+    }
+
+    @media (max-width: 640px) {
+      .floating-bar { display: flex; }
+      footer { padding-bottom: 86px; }
+      .footer-disclaimer { padding-bottom: 24px; }
+      .floating-bar .btn-primary { padding: 13px 22px; font-size: 14px; }
+    }
+
+    .floating-bar-text { font-size: 12px; color: rgba(255,255,255,.55); line-height: 1.3; }
+    .floating-bar-text strong { display: block; color: var(--white); font-size: 15px; font-weight: 700; }
+
+    /* ─── GOLD RULE ─── */
+    .gold-rule {
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold) 0%, var(--gold-light) 50%, var(--gold) 100%);
+    }
+
+    /* ─── SCROLL REVEAL ─── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity .6s ease, transform .6s ease;
+    }
+
+    .reveal.visible { opacity: 1; transform: none; }
+
+    /* ─── PHONE SVG ICON (reusable) ─── */
+    .ph { display:inline-block; vertical-align:middle; }
+  </style>
+</head>
+<body>
+
+<!-- ══ HEADER ══ -->
+<header>
+  <a href="#" class="logo" aria-label="Lincoln Emergency Plumbing">
+    <svg class="logo-shield" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M19 3L5 8.5V19C5 26.18 11.08 32.76 19 35C26.92 32.76 33 26.18 33 19V8.5L19 3Z" fill="#1A56CC" stroke="rgba(255,255,255,.18)" stroke-width="1"/>
+      <path d="M13 19l4 4 8-8" stroke="#C9973A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="19" cy="12" r="3" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1.2"/>
+      <path d="M19 15v4" stroke="rgba(255,255,255,.35)" stroke-width="1.2" stroke-linecap="round"/>
+    </svg>
+    <span class="logo-name">
+      Lincoln Emergency Plumbing
+      <span>24/7 Plumbing Service · Lincoln, NE</span>
+    </span>
+  </a>
+  <div class="header-right">
+    <div class="header-phone-wrap">
+      <span class="header-phone-label">Available 24/7 — Call Now</span>
+      <a href="tel:+14028854857" class="header-phone-num">(402) 885-4857</a>
+    </div>
+    <a href="tel:+14028854857" class="btn-primary">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 .18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.19-1.19a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+      Call Now
+    </a>
+  </div>
+</header>
+
+<!-- ══ HERO ══ -->
+<section class="hero">
+  <div class="hero-inner">
+
+    <div class="hero-badge">
+      <span class="pulse-dot"></span>
+      Available Now · Lincoln, Nebraska
+    </div>
+
+    <h1>24/7 Emergency<br>Plumbing<br><em>in Lincoln</em></h1>
+
+    <p class="hero-sub">
+      Call now to get immediate help from a local plumber — available 24/7.
+    </p>
+
+    <p class="hero-trust-line">
+      We connect you with <strong>licensed local plumbers in Lincoln</strong> — fast.
+    </p>
+
+    <p class="hero-no-obligation">No obligation — just immediate help when you need it.</p>
+
+    <div class="hero-cta-row">
+      <a href="tel:+14028854857" class="btn-hero">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 .18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.19-1.19a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+        Call Now for Immediate Help
+      </a>
+      <span class="hero-phone-alt">or dial <a href="tel:+14028854857">(402) 885-4857</a></span>
+    </div>
+
+    <div class="hero-microcopy">
+      <span>Speak to a plumber in minutes</span>
+      <span>No waiting or callbacks</span>
+      <span>Available 24/7</span>
+    </div>
+
+    <div class="hero-activity">
+      <div class="activity-icon">🏠</div>
+      <div class="activity-text">
+        <strong>Recently helped Lincoln homeowners</strong> with burst pipes, drain clogs, and water heater emergencies.
+      </div>
+    </div>
+
+    <div class="hero-trust">
+      <div class="trust-item">
+        <div class="trust-icon">🕐</div>
+        <div class="trust-text"><strong>24/7 Service</strong>Always available</div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">⚡</div>
+        <div class="trust-text"><strong>Immediate Help</strong>Minutes, not hours</div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">🛡️</div>
+        <div class="trust-text"><strong>Vetted Pros</strong>Screened contractors</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="gold-rule"></div>
+
+<!-- ══ SERVICES ══ -->
+<section class="services" id="services">
+  <div class="services-header reveal">
+    <div class="section-eyebrow">
+      <span class="eyebrow-line"></span>
+      <span class="eyebrow-text">What We Do</span>
+    </div>
+    <h2 class="section-title">Our Plumbing Services</h2>
+  </div>
+
+  <!-- Mid-page CTA strip -->
+  <div class="services-cta-strip reveal">
+    <div class="strip-text">
+      <strong>Plumbing emergency?</strong> Don't wait — get immediate help right now.
+    </div>
+    <div class="strip-right">
+      <a href="tel:+14028854857" class="strip-phone">(402) 885-4857</a>
+      <a href="tel:+14028854857" class="btn-primary">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 .18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.19-1.19a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+        Call Now
+      </a>
+    </div>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-icon-wrap">🚨</div>
+      <h3>Emergency Plumbing</h3>
+      <p>Burst pipes, flooding, or anything urgent — get immediate help now.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon-wrap">🌀</div>
+      <h3>Drain Cleaning</h3>
+      <p>Clogged sinks, showers, or sewer lines cleared fast and properly.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon-wrap">💧</div>
+      <h3>Leak Repair</h3>
+      <p>From slow drips to major leaks — stopped before they cause damage.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon-wrap">🔥</div>
+      <h3>Water Heater Repair</h3>
+      <p>No hot water? Get a local plumber on the way fast.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon-wrap">🔧</div>
+      <h3>Pipe Repair</h3>
+      <p>Cracked, frozen, or broken pipes — fixed right the first time.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ WHY US ══ -->
+<section class="why" id="why">
+  <div class="section-eyebrow reveal">
+    <span class="eyebrow-line"></span>
+    <span class="eyebrow-text">Why Choose Us</span>
+  </div>
+  <h2 class="section-title reveal">Why Lincoln Homeowners<br>Call Us First</h2>
+
+  <div class="why-layout">
+    <div class="why-list">
+      <div class="why-item reveal">
+        <div class="why-num">1</div>
+        <div>
+          <h3>24/7 Availability</h3>
+          <p>Day, night, weekends, and holidays — our network of plumbers is always on call. Emergencies don't wait for business hours.</p>
+        </div>
+      </div>
+      <div class="why-item reveal">
+        <div class="why-num">2</div>
+        <div>
+          <h3>Immediate Help, Fast</h3>
+          <p>One call connects you to an available plumber right away. No hold music, no callbacks — immediate help when you need it most.</p>
+        </div>
+      </div>
+      <div class="why-item reveal">
+        <div class="why-num">3</div>
+        <div>
+          <h3>Screened &amp; Vetted Contractors</h3>
+          <p>We only work with contractors who carry proper licensing and insurance. Qualified professionals at your door.</p>
+        </div>
+      </div>
+      <div class="why-item reveal">
+        <div class="why-num">4</div>
+        <div>
+          <h3>Affordable, Upfront Pricing</h3>
+          <p>The plumbers we work with quote before they start. No surprise bills, no hidden fees — honest pricing upfront.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="why-panel reveal">
+      <div class="why-panel-eyebrow">Get Immediate Help</div>
+      <h3>Don't let a plumbing problem get worse.</h3>
+      <p>One call gets you immediate help from a local plumber — no voicemail, no runaround, no obligation.</p>
+      <a href="tel:+14028854857" class="why-panel-phone">
+        <div class="phone-icon-circle">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#0B1C3A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 .18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.19-1.19a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+        </div>
+        <div>
+          <div class="why-panel-phone-sub">Tap to call immediately</div>
+          <div class="why-panel-phone-num">(402) 885-4857</div>
+        </div>
+      </a>
+      <a href="tel:+14028854857" class="btn-primary" style="width:100%;justify-content:center;font-size:15px;padding:15px;">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 .18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.19-1.19a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+        Call Now — Available 24/7
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="gold-rule"></div>
+
+<!-- ══ FINAL CTA ══ -->
+<section class="final-cta">
+  <div class="final-cta-inner reveal">
+    <h2>Need Immediate Help<br>Right Now?</h2>
+    <p>Don't wait — call now and get a local plumber on the way immediately.</p>
+    <a href="tel:+14028854857" class="final-phone">(402) 885-4857</a>
+    <br>
+    <a href="tel:+14028854857" class="btn-hero-lg">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 .18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.19-1.19a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+      Call Now
+    </a>
+    <div class="final-cta-microcopy">✔ Speak to a plumber in minutes &nbsp;·&nbsp; ✔ Available 24/7 &nbsp;·&nbsp; ✔ No obligation</div>
+  </div>
+</section>
+
+<!-- ══ CONTACT ══ -->
+<section class="contact" id="contact">
+  <div class="section-eyebrow reveal">
+    <span class="eyebrow-line"></span>
+    <span class="eyebrow-text">Get In Touch</span>
+  </div>
+  <h2 class="section-title reveal">Can't Call Right Now?</h2>
+
+  <div class="contact-layout">
+    <div class="contact-info reveal">
+      <h3>We'll get a plumber to you — fast.</h3>
+      <p>Leave your name and number below and we'll have a plumber reach you as quickly as possible. For the fastest response, call us directly right now.</p>
+
+      <a href="tel:+14028854857" class="contact-phone-block">
+        <div class="cp-icon">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#0B1C3A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 .18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.19-1.19a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+        </div>
+        <div>
+          <div class="cp-text-label">Call for Immediate Help</div>
+          <div class="cp-text-num">(402) 885-4857</div>
+        </div>
+      </a>
+
+      <div class="contact-hours">
+        <span>🕐</span>
+        <span>Available <strong>24 hours a day, 7 days a week</strong> — including all holidays</span>
+      </div>
+    </div>
+
+    <div class="contact-form-wrap reveal">
+      <div class="form-title">Request a Callback</div>
+      <div class="form-sub">Fill this out and we'll have someone call you back shortly.</div>
+      <form onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="John Smith" required autocomplete="name" />
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="(402) 000-0000" required autocomplete="tel" />
+        </div>
+        <div class="form-group">
+          <label for="issue">What's the Issue?</label>
+          <select id="issue" name="issue" required>
+            <option value="" disabled selected>Select your issue</option>
+            <option>Burst or Leaking Pipe</option>
+            <option>Clogged Drain</option>
+            <option>No Hot Water</option>
+            <option>Sewage Backup</option>
+            <option>Toilet Overflow</option>
+            <option>Water Heater Problem</option>
+            <option>Other Emergency</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-submit" id="submitBtn">Request Immediate Callback</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-copy">© 2025 Lincoln Emergency Plumbing · Serving Lincoln, Nebraska and surrounding areas</div>
+  <div class="footer-phone"><a href="tel:+14028854857">(402) 885-4857</a></div>
+</footer>
+<div class="footer-disclaimer">
+  Lincoln Emergency Plumbing is an independent referral service that connects consumers with licensed, independent plumbing contractors in the Lincoln, Nebraska area. We are not a licensed plumbing contractor and do not perform plumbing services. All work is performed by independent third-party contractors. Contractor licensing and insurance status should be verified prior to engaging services.
+</div>
+
+<!-- ══ FLOATING CALL BAR (mobile only) ══ -->
+<div class="floating-bar" id="floatingBar">
+  <div class="floating-bar-text">
+    <strong>(402) 885-4857</strong>
+    Tap to call — Available Now
+  </div>
+  <a href="tel:+14028854857" class="btn-primary">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.09 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 .18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.19-1.19a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+    Call Now
+  </a>
+</div>
+
+<script>
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        entry.target.style.transitionDelay = (i * 0.04) + 's';
+        entry.target.classList.add('visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08 });
+  reveals.forEach(el => revealObserver.observe(el));
+
+  // Hide floating bar only when inside the contact form itself
+  const floatingBar = document.getElementById('floatingBar');
+  const formWrap = document.querySelector('.contact-form-wrap');
+  const barObserver = new IntersectionObserver(([entry]) => {
+    floatingBar.style.transform = entry.isIntersecting ? 'translateY(110%)' : 'translateY(0)';
+  }, { threshold: 0.2 });
+  if (formWrap) barObserver.observe(formWrap);
+
+  // Form success
+  function handleSubmit(e) {
+    e.preventDefault();
+    const btn = document.getElementById('submitBtn');
+    btn.textContent = '✔ Received! We\'ll call you back shortly.';
+    btn.style.background = '#14532d';
+    btn.style.letterSpacing = '0';
+    btn.disabled = true;
+  }
+</script>
+</body>
+</html>
